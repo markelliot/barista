@@ -5,7 +5,7 @@ buildscript {
     configurations.classpath {
         resolutionStrategy {
             // Fix https://github.com/jreleaser/jreleaser/issues/1643
-            force("org.eclipse.jgit:org.eclipse.jgit:5.13.0.202109080827-r")
+            force("org.eclipse.jgit:org.eclipse.jgit:8.0.0.202612020050-r")
         }
     }
 }
